@@ -181,7 +181,9 @@ const Header: React.FC<Header> = ({
         </LightTooltip>
       )}
       {location.pathname !== "/" &&
-        location.pathname !== "/search" && (
+        location.pathname !== "/search" &&
+        location.pathname !== "/!" &&
+        !location.pathname.includes("!") && (
           <div style={{ display: "flex", justifyContent: "center", flex: "1" }}>
             <QuickSearch />
           </div>
